@@ -1,0 +1,324 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+    <head> 
+        <meta charset="UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <meta name="description" content="Tag List"> 
+        <title>120+ Tag Dictionary</title> 
+        <link rel="stylesheet" href="style.css"> 
+        <link rel="icon" href="favicon.ico"> 
+        <style> 
+        * {
+            margin: 0; /* Removes default space outside elements */
+            padding: 0; /* Removes default space inside elements */
+            box-sizing: border-box; /* Includes padding/border in the total width/height */
+        }
+
+        /* Root variables: for easy theme management */
+        :root {
+            --glass-bg: rgba(255, 255, 255, 0.8); /* Semi-transparent white for glass effect */
+            --primary-color: #2c3e50; /* Dark blue for headers and buttons */
+        }
+
+        /* Body Styling with Dynamic Background */
+        body {
+            /* Uses a dynamic URL to fetch a new random image from Unsplash on every refresh */
+            background-image: url('https://picsum.photos/1920/1080?nature'); 
+            
+            /* Ensures the image stretches to fill the entire screen */
+            background-size: cover; 
+            
+            /* Centers the background image */
+            background-position: center; 
+            
+            /* Keeps the background from scrolling with the content */
+            background-attachment: fixed; 
+            
+            /* Prevents the image from repeating if the page is long */
+            background-repeat: no-repeat; 
+            
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Layout Containers */
+        header, footer {
+            background-color: rgba(44, 62, 80, 0.9); /* Transparent dark blue */
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            backdrop-filter: blur(5px); /* Blurs the background behind the header */
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 40px auto; /* Centers the main content area */
+            padding: 20px;
+        }
+
+        /* Glassmorphism Section Styling */
+        /* This ensures your 120+ tags are readable over a busy background image */
+        section, article {
+            background: var(--glass-bg); /* Translucent background */
+            backdrop-filter: blur(10px); /* Blurs the image behind the section */
+            -webkit-backdrop-filter: blur(10px); /* Safari support */
+            border: 1px solid rgba(255, 255, 255, 0.3); /* Subtle white border */
+            border-radius: 15px; /* Rounded corners */
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+        }
+
+        /* Typography Styling */
+        h1, h2, h3 {
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        /* Specific Tag Styles */
+        mark {
+            background-color: #f1c40f; /* Yellow highlight */
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+
+        code, kbd, samp {
+            background: #eee;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        /* Form Elements */
+        fieldset {
+            border: 2px solid var(--primary-color);
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background: rgba(255, 255, 255, 0.9); /* Makes inputs slightly transparent */
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse; /* Removes gaps between table cells */
+            background: white;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 15px;
+            text-align: left;
+        }
+
+        th {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        /* Navigation Links */
+        nav ul {
+            list-style: none; /* Removes bullet points */
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none; /* Removes underlines */
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #3498db; /* Changes color on hover */
+        }
+
+        /* Media Styling */
+        img, video, iframe {
+            max-width: 100%; /* Prevents overflow */
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        </style>
+    <script> /* Used for internal JavaScript logic */ </script>
+    <base href="https://example.com/"> 
+    <noscript> Please enable JS to see the full site.
+    </noscript>
+</head>
+<body> 
+    <header> 
+        <nav> 
+            <menu> 
+                <li>
+                    <a href="#text">Text</a>
+                </li> 
+            </menu>
+        </nav>
+    </header>
+    <main> 
+        <hgroup> 
+            <h1>The Great Tag List</h1> 
+            <p>A deep dive into HTML5.</p> 
+        </hgroup>
+        <section id="text"> 
+            <article> 
+                <h2>Text Level Semantics</h2> 
+                <p>
+                    <b>Bold text</b> 
+                    <strong>Important text</strong> 
+                    <i>Italic text</i> 
+                    <em>Emphasized text</em> 
+                    <mark>Highlighted</mark> 
+                    <small>Small print</small> 
+                    <s>Strikethrough</s> 
+                    <u>Underlined</u> </p>
+                <p>
+                    <abbr title="World Wide Web">WWW</abbr> 
+                    <cite>Moby Dick</cite> 
+                    <q>To be or not to be.</q> 
+                    <dfn>HTML</dfn> is a language. </p>
+                <p>
+                    <span style="color:red">Inline container</span> <br> <wbr> </p>
+
+                <p>
+                    Chemical: H<sub>2</sub>O Math: E=mc<sup>2</sup> Time: <time datetime="2026-01-21">Today</time> </p>
+
+                <p>
+                    <code>Code snippet</code> 
+                    <kbd>Ctrl + C</kbd> 
+                    <samp>System Error</samp> 
+                    <var>x = 5</var> 
+                </p>
+                <p>
+                    <del>This was deleted</del> 
+                    <ins>This was added</ins> 
+                </p>
+                <p>
+                    <ruby>漢 <rt>かん</rt></ruby> 
+                    <bdi>User123</bdi> 
+                    <bdo dir="rtl">Mirror</bdo> 
+                </p>
+            </article>
+
+            <hr> 
+        </section>
+
+        <section id="lists">
+            <ul> <li>Apple</li> </ul>
+            <ol> <li>First</li>
+            </ol>
+            <dl> <dt>Coffee</dt> <dd>Black drink</dd> </dl>
+        </section>
+
+        <section id="media">
+            <figure> 
+                <img src="img.jpg" alt="Description"> 
+                <figcaption>Figure Caption</figcaption> 
+            </figure>
+            <picture> <source srcset="large.jpg" media="(min-width: 800px)"> 
+                <img src="small.jpg" alt="Responsive">
+            </picture>
+            <video controls> 
+                <source src="vid.mp4" type="video/mp4">
+                <track kind="subtitles" src="sub.vtt"> 
+            </video>
+
+            <audio controls src="audio.mp3"></audio> 
+            <svg width="20" height="20"></svg> 
+            <canvas id="canvas"></canvas> 
+            <map name="workmap"> 
+                <area shape="rect" coords="34,44,270,350" href="link.html" alt="Clickable"> 
+            </map>
+        </section>
+        <section id="forms">
+            <fieldset> 
+                <legend>Contact Form</legend> 
+                <form action="/submit" method="POST"> 
+                    <label for="name">Name:</label> 
+                    <input type="text" id="name"> 
+                    <input type="password" id="pass"> 
+                    <input type="checkbox" id="c"> 
+                    <input type="radio" name="g" id="r"> 
+                    <input type="color"> <input type="date"> 
+                    <input type="range"> <input type="file"> 
+                    <input type="submit" value="Go"> 
+                    <input type="reset"> 
+                    <input type="hidden" value="ID123"> 
+                    <textarea>Text area</textarea> 
+                    <select> <optgroup label="Cities"> 
+                        <option>London</option> 
+                    </optgroup>
+                    </select>
+
+                    <input list="data">
+                    <datalist id="data"> 
+                        <option value="Suggestion">
+                    </datalist>
+                    <progress value="50" max="100"></progress> 
+                    <meter value="0.5">50%</meter> 
+                    <output>Result</output> 
+                    <button type="button">Click Me</button> 
+                </form>
+            </fieldset>
+        </section>
+        <section id="tables">
+            <table> 
+                <caption>Title</caption> 
+                <colgroup> 
+                    <col style="background:red"> 
+                </colgroup>
+                <thead> 
+                    <tr> 
+                        <th>Header</th> 
+                    </tr>
+                </thead>
+                <tbody> <tr>
+                        <td>Data</td> 
+                    </tr>
+                </tbody>
+                <tfoot> 
+                    <tr>
+                        <td>End</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        <section id="interactive">
+            <details> 
+                <summary>Toggle Me</summary> 
+                <p>Hidden info revealed!</p>
+            </details>
+            <dialog open>Modal Window</dialog> 
+        </section>
+        <section id="external">
+            <iframe>
+            </iframe> 
+            <embed src="file.swf"> 
+                <object data="file.pdf"></object> 
+                <param name="autoplay" value="true"> 
+                <portal src="site.com"></portal> 
+            </section>
+    </main>
+    <aside> 
+        <h3>Quick Links</h3>
+    </aside>
+    <footer> 
+        <address>Contact us at example.com</address> 
+        <p>&copy; 2026</p>
+    </footer>
+    <template id="tmp"> <p>Template Content</p>
+    </template>
+    <slot name="s1"></slot> 
+</body>
+</html>
