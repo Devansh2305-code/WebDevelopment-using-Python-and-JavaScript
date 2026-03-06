@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Task Master</h1>
+            <p>Stay organized and check off your goals one by one.</p>
+        </header>
+
+        <main>
+            <section class="input-section">
+                <input type="text" id="taskInput" placeholder="What needs to be done?">
+                <button id="addTaskBtn">Add Task</button>
+            </section>
+
+            <section class="list-section">
+                <ul id="taskList">
+                    </ul>
+            </section>
+            
+            <footer class="stats">
+                <p>Completed: <span id="completedCount">0</span> | Pending: <span id="pendingCount">0</span></p>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

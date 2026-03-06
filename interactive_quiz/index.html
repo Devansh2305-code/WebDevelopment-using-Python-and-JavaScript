@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassmorphism Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div id="intro-screen">
+            <h1>Quick Quiz</h1>
+            <p>Test your knowledge with this sleek interactive challenge.</p>
+            <button onclick="startQuiz()">Start Quiz</button>
+        </div>
+
+        <div id="quiz-screen" class="hidden">
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+            <h2 id="question-text"></h2>
+            <div id="options-container"></div>
+            <button id="next-btn" class="hidden" onclick="handleNext()">Next Question</button>
+        </div>
+
+        <div id="result-screen" class="hidden">
+            <h2 id="score-text"></h2>
+            <p id="feedback-msg"></p>
+            <button onclick="restartQuiz()">Restart Quiz</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

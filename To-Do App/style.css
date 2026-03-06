@@ -1,0 +1,234 @@
+/* --- Root Variables for a Modern Palette --- */
+:root {
+    --bg-gradient: linear-gradient(135deg, #74ebd5 0%, #9face6 100%); /* Modern gradient background */
+    --container-bg: #ffffff;
+    --primary-color: #4a90e2; /* Blue */
+    --accent-color: #6c5ce7; /* Purple accent */
+    --success-color: #00b894; /* Green */
+    --warning-color: #f39c12; /* Orange */
+    --danger-color: #d63031;  /* Red */
+    --text-dark: #2d3436;
+    --text-muted: #636e72;
+    --box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* Soft, pronounced shadow */
+    --transition-fast: 0.2s ease;
+}
+
+/* --- Global Resets --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif; /* A cleaner, more modern font if available, else default sans-serif */
+    background: var(--bg-gradient);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Center vertically */
+    color: var(--text-dark);
+}
+
+/* --- Main Container --- */
+.container {
+    background: var(--container-bg);
+    width: 90%;
+    max-width: 450px;
+    padding: 2.5rem 2rem;
+    border-radius: 16px;
+    box-shadow: var(--box-shadow);
+    transition: transform 0.3s ease; /* Fun hover effect */
+}
+
+.container:hover {
+    transform: translateY(-5px); /* Lift slightly on hover */
+}
+
+/* --- Header Styling --- */
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    color: var(--accent-color);
+    margin-bottom: 0.5rem;
+    letter-spacing: -1px;
+}
+
+header p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    font-weight: 300;
+}
+
+/* --- Input Section --- */
+.input-section {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 2rem;
+    background: #f8f9fa; /* Slight background contrast */
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.05); /* Sunken look */
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: var(--transition-fast);
+    background: #fff;
+}
+
+input[type="text"]:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.15); /* Soft focus ring */
+    outline: none;
+}
+
+/* --- Button Styling --- */
+button {
+    padding: 12px 18px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: background var(--transition-fast), transform var(--transition-fast);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+button:active {
+    transform: scale(0.97); /* "Pressed" feel */
+}
+
+#addTaskBtn {
+    background: var(--primary-color);
+    color: white;
+}
+
+#addTaskBtn:hover {
+    background: #357abd; /* Darker blue */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* --- Task List Section --- */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background: #fff;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    gap: 12px;
+    border: 1px solid #f0f0f0;
+    transition: var(--transition-fast);
+    position: relative;
+    overflow: hidden;
+}
+
+.task-item:hover {
+    border-color: #dcdde1;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+}
+
+/* Custom Checkbox Design (Pure CSS, no JS change) */
+.complete-checkbox {
+    appearance: none; /* Hide default */
+    width: 20px;
+    height: 20px;
+    border: 2px solid #bdc3c7;
+    border-radius: 50%; /* Round checkbox */
+    cursor: pointer;
+    position: relative;
+    transition: var(--transition-fast);
+}
+
+.complete-checkbox:checked {
+    background-color: var(--success-color);
+    border-color: var(--success-color);
+}
+
+.complete-checkbox:checked::after {
+    content: '✔';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 12px;
+}
+
+/* Task Text & Completed State */
+.task-text {
+    flex: 1;
+    font-size: 1rem;
+    color: var(--text-dark);
+    transition: var(--transition-fast);
+    padding-right: 10px;
+}
+
+.completed .task-text {
+    text-decoration: line-through;
+    color: #a0a0a0; /* Lighter grey */
+    font-style: italic;
+}
+
+/* Completed background color change */
+.task-item.completed {
+    background-color: #f9fdfc;
+    border-color: #def7f2;
+}
+
+/* Edit and Delete Button Tweaks */
+.edit-btn {
+    background: var(--warning-color);
+    color: white;
+    padding: 8px 12px;
+    font-size: 0.8rem;
+}
+
+.edit-btn:hover {
+    background: #e67e22; /* Darker orange */
+}
+
+.delete-btn {
+    background: var(--danger-color);
+    color: white;
+    padding: 8px 12px;
+    font-size: 0.8rem;
+}
+
+.delete-btn:hover {
+    background: #c0392b; /* Darker red */
+}
+
+/* --- Footer Stats Styling --- */
+.stats {
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    border-top: 1px solid #eee;
+    padding-top: 1rem;
+    text-align: center;
+}
+
+.stats p {
+    display: inline-flex;
+    gap: 15px;
+}
+
+#completedCount, #pendingCount {
+    font-weight: 700;
+    color: var(--accent-color);
+}
